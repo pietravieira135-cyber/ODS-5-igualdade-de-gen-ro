@@ -722,6 +722,39 @@ nav a:hover {
         max-width: 190px;
         height: 160px;
     }
+
+/* ===== MENU RESPONSIVO PARA CELULAR ===== */
+@media screen and (max-width: 800px) {
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        padding: 15px 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 9px 12px;
+        margin: 0;
+        text-align: center;
+    }
+
+    nav .logo-menu {
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+        margin: 5px;
+    }
+
+    nav .logo-menu svg {
+        width: 36px;
+        height: 36px;
+    }
+}
+
 }
 
 /* ===== LINHA DO TEMPO ===== */
@@ -1045,4 +1078,80 @@ nav .logo-menu svg {
     width: 42px;
     height: 42px;
     overflow: visible;
+}
+/* ===== BARRA DE PROGRESSO ===== */
+#barra-progresso {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: linear-gradient(90deg, #a64d6d, #d7a5b6);
+    z-index: 9999;
+    transition: width 0.1s ease;
+}
+/* ===== ANIMAÇÕES AO ROLAR A PÁGINA ===== */
+.animar-entrada {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animar-entrada.visivel {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ===== BOTÃO FLUTUANTE VOLTAR AO TOPO ===== */
+#voltar-topo {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: #682B43;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(53, 19, 33, 0.25);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: 0.3s ease;
+    z-index: 999;
+}
+
+#voltar-topo.visivel {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#voltar-topo:hover {
+    background: #A64D6D;
+    transform: translateY(-4px);
+}
+/* ===== DESTAQUES VISUAIS ===== */
+.destaque-info {
+    background: #F4E9EC;
+    border-left: 5px solid #A64D6D;
+    padding: 18px 22px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.destaque-info strong {
+    color: #682B43;
+}
+
+.destaque-info p {
+    margin-bottom: 0;
+}
+/* ===== MENU COM SEÇÃO ATIVA ===== */
+nav a.ativo {
+    background-color: #682B43;
+    color: #ffffff;
+    border-radius: 20px;
+    transition: 0.3s ease;
 }

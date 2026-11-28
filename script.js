@@ -178,3 +178,75 @@ function reiniciarQuiz() {
 }
 
 carregarPergunta();
+// ===== BARRA DE PROGRESSO =====
+window.addEventListener("scroll", function () {
+    const barra = document.getElementById("barra-progresso");
+
+    const alturaTotal = document.documentElement.scrollHeight - window.innerHeight;
+    const progresso = (window.scrollY / alturaTotal) * 100;
+
+    barra.style.width = progresso + "%";
+});
+// ===== ANIMAÇÕES AO ROLAR A PÁGINA =====
+const elementosAnimados = document.querySelectorAll(
+    ".card, .introducao, .interativo, .mensagem-final"
+);
+
+elementosAnimados.forEach(function (elemento) {
+    elemento.classList.add("animar-entrada");
+});
+
+const observador = new IntersectionObserver(function (entradas) {
+    entradas.forEach(function (entrada) {
+        if (entrada.isIntersecting) {
+            entrada.target.classList.add("visivel");
+            observador.unobserve(entrada.target);
+        }
+    });
+}, {
+    threshold: 0.1
+});
+
+elementosAnimados.forEach(function (elemento) {
+    observador.observe(elemento);
+});
+// ===== BOTÃO FLUTUANTE VOLTAR AO TOPO =====
+const botaoTopo = document.getElementById("voltar-topo");
+
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 400) {
+        botaoTopo.classList.add("visivel");
+    } else {
+        botaoTopo.classList.remove("visivel");
+    }
+});
+
+botaoTopo.addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+// ===== MENU COM SEÇÃO ATIVA =====
+const secoes = document.querySelectorAll("section[id]");
+const linksMenu = document.querySelectorAll("nav a[href^='#']");
+
+window.addEventListener("scroll", function () {
+    let secaoAtual = "";
+
+    secoes.forEach(function (secao) {
+        const topo = secao.offsetTop - 150;
+
+        if (window.scrollY >= topo) {
+            secaoAtual = secao.getAttribute("id");
+        }
+    });
+
+    linksMenu.forEach(function (link) {
+        link.classList.remove("ativo");
+
+        if (link.getAttribute("href") === "#" + secaoAtual) {
+            link.classList.add("ativo");
+        }
+    });
+});
