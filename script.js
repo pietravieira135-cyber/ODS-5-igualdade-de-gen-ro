@@ -212,6 +212,7 @@ elementosAnimados.forEach(function (elemento) {
 });
 // ===== BOTÃO FLUTUANTE VOLTAR AO TOPO =====
 const botaoTopo = document.getElementById("voltar-topo");
+console.log(botaoTopo);
 
 window.addEventListener("scroll", function () {
     if (window.scrollY > 400) {
@@ -228,25 +229,25 @@ botaoTopo.addEventListener("click", function () {
     });
 });
 // ===== MENU COM SEÇÃO ATIVA =====
-const secoes = document.querySelectorAll("section[id]");
+const secoesMenu = document.querySelectorAll("section[id]");
 const linksMenu = document.querySelectorAll("nav a[href^='#']");
+alert("Seções: " + secoesMenu.length + "\nLinks: " + linksMenu.length);
 
-window.addEventListener("scroll", function () {
-    let secaoAtual = "";
+function atualizarMenuAtivo() {
+    let secaoAtual = secoesMenu[0].id;
 
-    secoes.forEach(function (secao) {
-        const topo = secao.offsetTop - 150;
-
-        if (window.scrollY >= topo) {
-            secaoAtual = secao.getAttribute("id");
+    secoesMenu.forEach(function (secao) {
+        if (window.scrollY + 250 >= secao.offsetTop) {
+            secaoAtual = secao.id;
         }
     });
 
     linksMenu.forEach(function (link) {
-        link.classList.remove("ativo");
+        const destino = link.getAttribute("href");
 
-        if (link.getAttribute("href") === "#" + secaoAtual) {
-            link.classList.add("ativo");
-        }
+        link.classList.toggle("ativo", destino === "#" + secaoAtual);
     });
-});
+}
+
+window.addEventListener("scroll", atualizarMenuAtivo);
+atualizarMenuAtivo();

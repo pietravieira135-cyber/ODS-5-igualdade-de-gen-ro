@@ -361,7 +361,6 @@ nav a,
         transform: translateY(-4px);
     }
 }
-
 nav a:hover,
 .mulher:hover,
 .metas-grid button:hover,
@@ -705,6 +704,7 @@ nav a:hover {
     text-align: left;
 }
 
+
 /* ===== AJUSTES PARA CELULAR ===== */
 
 @media screen and (max-width: 800px) {
@@ -723,9 +723,7 @@ nav a:hover {
         height: 160px;
     }
 
-/* ===== MENU RESPONSIVO PARA CELULAR ===== */
-@media screen and (max-width: 800px) {
-
+    /* Menu no celular */
     nav {
         display: flex;
         flex-wrap: wrap;
@@ -753,8 +751,6 @@ nav a:hover {
         width: 36px;
         height: 36px;
     }
-}
-
 }
 
 /* ===== LINHA DO TEMPO ===== */
@@ -1154,4 +1150,656 @@ nav a.ativo {
     color: #ffffff;
     border-radius: 20px;
     transition: 0.3s ease;
+}
+/* ===== DESTAQUE DO MENU ATIVO ===== */
+nav a.ativo {
+    background: #682B43 !important;
+    color: #ffffff !important;
+    border: 2px solid #A64D6D;
+    border-radius: 20px;
+    box-shadow: 0 3px 10px rgba(53, 19, 33, 0.2);
+    animation: none;
+}
+/* ===== BOTÃO VOLTAR AO TOPO NO CELULAR ===== */
+@media screen and (max-width: 800px) {
+    #voltar-topo {
+        position: fixed;
+        bottom: 20px;
+        right: 15px;
+        width: 50px;
+        height: 50px;
+        z-index: 9999;
+        font-size: 26px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+/* ===== ODS 5 NO MUNDO ===== */
+
+/* ===== ODS 5 NO MUNDO ===== */
+
+#ods-mundo {
+    background: #351321;
+    color: #F4E9EC;
+    border: 1px solid #682B43;
+    padding: 35px;
+}
+
+#ods-mundo h2 {
+    color: #F4E9EC;
+    font-size: 32px;
+    text-align: left;
+    border-bottom: 2px solid #A64D6D;
+    padding-bottom: 15px;
+}
+
+#ods-mundo > p {
+    color: #F4E9EC;
+    line-height: 1.8;
+}
+
+#ods-mundo .mundo-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin: 30px 0;
+}
+
+#ods-mundo .mundo-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #A64D6D;
+    border-radius: 0;
+    padding: 25px 10px;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+#ods-mundo .mundo-card:hover {
+    transform: translateX(8px);
+    box-shadow: none;
+}
+
+#ods-mundo .mundo-card h3 {
+    color: #D7A5B6;
+    font-size: 38px;
+    min-width: 190px;
+    margin: 0;
+}
+
+#ods-mundo .mundo-card p {
+    color: #F4E9EC;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+#ods-mundo .fonte-dados {
+    color: #D7A5B6;
+    font-size: 12px;
+}
+
+@media screen and (max-width: 600px) {
+    #ods-mundo {
+        padding: 22px;
+    }
+
+    #ods-mundo .mundo-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    #ods-mundo .mundo-card h3 {
+        font-size: 34px;
+        min-width: auto;
+    }
+}
+
+/* ===== ENCERRAMENTO DO SITE ===== */
+
+.mensagem-final {
+    background: linear-gradient(135deg, #351321, #682B43);
+    color: #F4E9EC;
+    text-align: center;
+    padding: 55px 35px;
+    border-radius: 22px;
+    margin: 50px auto;
+}
+
+.subtitulo-final {
+    color: #D7A5B6;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.mensagem-final h2 {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.mensagem-final > p {
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+.frase-final {
+    margin: 35px auto 0;
+    padding: 25px;
+    border-top: 1px solid #D7A5B6;
+}
+
+.frase-final h3 {
+    color: #D7A5B6;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+}
+
+.frase-final p {
+    font-size: 14px;
+}
+
+@media screen and (max-width: 600px) {
+    .mensagem-final {
+        padding: 35px 20px;
+    }
+
+    .mensagem-final h2 {
+        font-size: 27px;
+    }
+}
+
+
+/* ===== RODAPÉ INSTITUCIONAL ===== */
+
+.rodape {
+    background: #351321;
+    color: #F4E9EC;
+    margin-top: 70px;
+    padding: 55px 6% 20px;
+    border-top: 5px solid #A64D6D;
+}
+
+.rodape-principal {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 40px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.rodape-identidade {
+    max-width: 280px;
+}
+
+.rodape-logo {
+    width: 65px;
+    height: 65px;
+    border: 2px solid #D7A5B6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    color: #D7A5B6;
+    margin-bottom: 20px;
+}
+
+.rodape-logo span {
+    font-size: 12px;
+}
+
+.rodape-logo strong {
+    font-size: 25px;
+    font-family: 'Playfair Display', serif;
+}
+
+.rodape-identidade h2 {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.rodape-identidade p {
+    color: #D7A5B6;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.rodape-coluna {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.rodape-coluna h3 {
+    color: #D7A5B6;
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-family: 'Playfair Display', serif;
+}
+
+.rodape-coluna a {
+    color: #F4E9EC;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.rodape-coluna a:hover {
+    color: #D7A5B6;
+    transform: translateX(4px);
+}
+
+.rodape-divisor {
+    max-width: 1250px;
+    height: 1px;
+    background: #682B43;
+    margin: 45px auto 22px;
+}
+
+.rodape-inferior {
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.rodape-inferior p {
+    color: #D7A5B6;
+    font-size: 12px;
+}
+
+.rodape-topo {
+    color: #F4E9EC;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.rodape-topo:hover {
+    color: #D7A5B6;
+}
+
+.rodape-creditos {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid #682B43;
+}
+
+.rodape-creditos span {
+    color: #D7A5B6;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* RESPONSIVIDADE */
+@media screen and (max-width: 800px) {
+
+    .rodape {
+        padding: 40px 25px 20px;
+    }
+
+    .rodape-principal {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 20px;
+    }
+
+    .rodape-identidade {
+        grid-column: 1 / -1;
+        max-width: 100%;
+    }
+
+    .rodape-inferior {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+@media screen and (max-width: 450px) {
+
+    .rodape-principal {
+        grid-template-columns: 1fr;
+    }
+
+    .rodape-identidade {
+        grid-column: auto;
+    }
+
+}
+
+
+/* ===== NOVO CABEÇALHO ===== */
+
+.caixa-principal {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 35px 30px 25px;
+    margin: 30px auto;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(53, 19, 33, 0.08);
+}
+
+.caixa-principal img {
+    width: 250px;
+    max-width: 100%;
+    border-radius: 16px;
+    margin-bottom: 15px;
+}
+
+.caixa-principal h1 {
+    color: #682B43;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.caixa-principal .subtitulo {
+    color: #A64D6D;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* ===== MENU ORGANIZADO ===== */
+
+.caixa-principal nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.caixa-principal nav a {
+    margin: 0;
+    padding: 11px 16px;
+    font-size: 13px;
+}
+
+/* ===== APRESENTAÇÃO DO PROJETO ===== */
+
+.apresentacao-projeto {
+    background: #ffffff;
+    width: 90%;
+    max-width: 1250px;
+    margin: 35px auto;
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(53, 19, 33, 0.07);
+}
+
+.apresentacao-projeto h2 {
+    color: #682B43;
+    font-family: 'Playfair Display', serif;
+    margin: 25px 0 12px;
+}
+
+.apresentacao-projeto h2:first-child {
+    margin-top: 0;
+}
+
+.apresentacao-projeto p {
+    color: #59404A;
+    line-height: 1.9;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* ===== CELULAR ===== */
+
+@media screen and (max-width: 800px) {
+    .caixa-principal {
+        padding: 25px 18px;
+    }
+
+    .caixa-principal h1 {
+        font-size: 29px;
+    }
+
+    .caixa-principal img {
+        width: 200px;
+    }
+
+    .caixa-principal nav {
+        gap: 8px;
+    }
+
+    .caixa-principal nav a {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    .apresentacao-projeto {
+        padding: 25px 20px;
+    }
+}
+
+/* ===== NOVO VISUAL DO CABEÇALHO ===== */
+
+#topo {
+    padding: 35px 45px 40px;
+    border: 1px solid #ead5dc;
+    background: linear-gradient(180deg, #ffffff 0%, #fcf6f8 100%);
+}
+
+/* Imagem principal */
+#topo > img {
+    width: 180px;
+    max-width: 80%;
+    border-radius: 0;
+    margin-bottom: 10px;
+}
+
+/* Título */
+#topo h1 {
+    color: #682b43;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+/* Subtítulo */
+#topo .subtitulo {
+    color: #a64d6d;
+    font-size: 16px;
+    margin: 15px 0 30px;
+}
+
+/* Organização do menu */
+#topo nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin: 30px auto 0;
+}
+
+/* Links do menu */
+#topo nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0dce3;
+    color: #4b2635;
+    padding: 11px 16px;
+    margin: 0;
+    border: 1px solid transparent;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+#topo nav a:hover {
+    background: #682b43;
+    color: #ffffff;
+    border-color: #a64d6d;
+    transform: translateY(-3px);
+}
+
+/* Logo pequena dentro do menu */
+#topo nav a.logo-menu {
+    width: 42px;
+    height: 42px;
+    padding: 5px;
+    background: transparent;
+    color: #a64d6d;
+    border: none;
+}
+
+#topo nav a.logo-menu svg {
+    width: 32px;
+    height: 32px;
+}
+
+#topo nav a.logo-menu:hover {
+    background: #f0dce3;
+    color: #682b43;
+}
+
+/* Link da seção atual */
+#topo nav a.ativo {
+    background: #682b43 !important;
+    color: #ffffff !important;
+    border: 1px solid #a64d6d;
+}
+
+/* ===== CABEÇALHO NO CELULAR ===== */
+
+@media screen and (max-width: 800px) {
+    #topo {
+        width: 94%;
+        padding: 25px 15px;
+    }
+
+    #topo h1 {
+        font-size: 29px;
+    }
+
+    #topo nav {
+        gap: 8px;
+    }
+
+    #topo nav a {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    #topo nav a.logo-menu {
+        width: 38px;
+        height: 38px;
+    }
+}
+/* ===== ALINHAMENTO DOS TEXTOS ===== */
+
+.apresentacao-projeto p {
+    text-align: justify;
+    line-height: 1.8;
+    text-indent: 25px;
+}
+
+
+/* ===== PADRONIZAÇÃO DOS PARÁGRAFOS ===== */
+
+.card p,
+.introducao p,
+section p,
+.apresentacao-projeto p {
+    text-align: justify;
+    line-height: 1.8;
+}
+/* ===== ALINHAMENTO DA APRESENTAÇÃO ===== */
+
+.apresentacao-projeto h2 {
+    text-align: center !important;
+}
+
+.apresentacao-projeto p {
+    text-align: justify;
+    line-height: 1.8;
+}
+/* ===== CORREÇÃO DA LARGURA DO CABEÇALHO ===== */
+
+#topo {
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 1250px;
+    overflow: hidden;
+}
+
+#topo h1 {
+    max-width: 100%;
+    font-size: 38px;
+    overflow-wrap: break-word;
+}
+
+#topo nav {
+    box-sizing: border-box;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    overflow: visible;
+}
+
+#topo nav a {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* ===== AJUSTES PARA CELULAR ===== */
+
+@media screen and (max-width: 600px) {
+    #topo {
+        width: 96%;
+        padding: 22px 12px;
+    }
+
+    #topo h1 {
+        font-size: 27px;
+        line-height: 1.3;
+    }
+
+    #topo > img {
+        width: 145px;
+    }
+
+    #topo nav {
+        gap: 8px;
+    }
+
+    #topo nav a {
+        font-size: 11px;
+        padding: 9px 11px;
+    }
+}
+/* Centralizar subtítulo do cabeçalho */
+#topo p.subtitulo {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 20px auto 30px !important;
+    text-align: center !important;
+    text-indent: 0 !important;
 }
