@@ -231,7 +231,6 @@ botaoTopo.addEventListener("click", function () {
 // ===== MENU COM SEÇÃO ATIVA =====
 const secoesMenu = document.querySelectorAll("section[id]");
 const linksMenu = document.querySelectorAll("nav a[href^='#']");
-alert("Seções: " + secoesMenu.length + "\nLinks: " + linksMenu.length);
 
 function atualizarMenuAtivo() {
     let secaoAtual = secoesMenu[0].id;
