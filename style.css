@@ -1803,3 +1803,38 @@ section p,
     text-align: center !important;
     text-indent: 0 !important;
 }
+
+/* ===== QR CODE FINAL ===== */
+
+.qr-final {
+    text-align: center;
+    margin: 50px auto;
+    padding: 35px 20px;
+    width: 85%;
+    background: #ffffff;
+    border: 1px solid #ead5dc;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(53, 19, 33, 0.07);
+}
+
+.qr-final h2 {
+    color: #682b43;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 12px;
+}
+
+.qr-final p {
+    color: #59404a;
+    margin-bottom: 25px;
+}
+
+.qr-final img {
+    display: block;
+    width: 190px;
+    height: 190px;
+    margin: 0 auto;
+    padding: 10px;
+    background: #35094e;
+    border: 1px solid #ead5dc;
+    border-radius: 12px;
+}
